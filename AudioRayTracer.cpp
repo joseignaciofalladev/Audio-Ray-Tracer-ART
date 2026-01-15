@@ -1,13 +1,13 @@
 // Simple, modular acoustic ray-tracing prototype
 // Compile with: g++ -std=c++17 -O2 AudioRayTracer.cpp -pthread -o AudioRayTracer
-//
+
 // This file implements a configurable acoustic ray tracing system that:
 // - shoots acoustic rays from sources,
 // - traces reflections with per-material absorption and scattering,
 // - accumulates arrivals into an impulse response (IR),
 // - provides hooks for async tracing and acceleration structures,
 // - and demonstrates a small example scene.
-//
+
 // Notes:
 // - For production, replace brute-force scene intersection with BVH/spatial grid.
 // - Add diffraction (edge-based) and scattering convolution kernels for realism.
@@ -504,4 +504,5 @@ int main() {
 
     std::cout << "Done.\n";
     return 0;
+
 }
