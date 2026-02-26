@@ -28,8 +28,7 @@
 #include <map>
 #include <string>
 
-// ----------------------------- Basic Math ----------------------------------
-
+// Basic Math
 struct Vec3 {
     double x,y,z;
     Vec3():x(0),y(0),z(0){}
@@ -49,7 +48,7 @@ inline Vec3 reflect(const Vec3& I, const Vec3& N) {
     return I - N * (2.0 * I.dot(N));
 }
 
-// ------------------------- Acoustic Material --------------------------------
+// Acoustic Material
 // Simple acoustic material model: per-frequency-band absorbtion & scattering.
 // For simplicity we use single-band (broadband) coefficients here.
 
@@ -64,8 +63,7 @@ struct AcousticMaterial {
     AcousticMaterial(double a, double s, const std::string& n="mat"): absorption(a), scattering(s), name(n) {}
 };
 
-// ------------------------- Scene Objects -----------------------------------
-
+// Scene Objects
 struct HitInfo {
     double t;
     Vec3 position;
@@ -506,3 +504,4 @@ int main() {
     return 0;
 
 }
+
