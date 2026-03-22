@@ -125,8 +125,7 @@ public:
     }
 };
 
-// ------------------------ Acoustic Ray & Arrivals ----------------------------
-
+// Acoustic Ray & Arrivals
 struct AcousticArrival {
     double timeSec;     // time of arrival in seconds
     double energy;      // energy contribution (relative)
@@ -160,8 +159,7 @@ public:
     size_t size() const { return bins.size(); }
 };
 
-// ------------------------- Ray Tracer Configuration -------------------------
-
+// Ray Tracer Configuration
 struct RayTracerConfig {
     int raysPerSource = 2000;      // number of rays to sample per sound source
     int maxBounces = 8;            // maximum reflections per ray
@@ -172,8 +170,7 @@ struct RayTracerConfig {
     unsigned int rngSeed = 123456789u;
 };
 
-// ------------------------- Sound Source & Listener --------------------------
-
+// Sound Source & Listener
 struct SoundSource {
     Vec3 position;
     double power; // relative emitted power (scalar)
@@ -186,8 +183,7 @@ struct Listener {
     Listener(const Vec3& p, const Vec3& f=Vec3{0,0,1}): position(p), forward(f.normalized()) {}
 };
 
-// --------------------------- Acceleration Placeholder -----------------------
-
+// Acceleration Placeholder
 // In production you would implement BVH or uniform grid here. For clarity we
 // keep a brute-force intersection over scene objects and leave extension hooks.
 
