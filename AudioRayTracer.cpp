@@ -211,8 +211,7 @@ public:
     }
 };
 
-// ------------------------ Sampling & Random Utils --------------------------
-
+// Sampling & Random Utils
 class RNG {
 public:
     std::mt19937_64 gen;
@@ -244,8 +243,7 @@ public:
     }
 };
 
-// -------------------------- Acoustic Ray Tracer -----------------------------
-
+// Acoustic Ray Tracer
 class AcousticRayTracer {
 public:
     AcousticRayTracer(const Scene& s, const RayTracerConfig& cfg): scene(s), config(cfg), rng(cfg.rngSeed) {}
@@ -401,8 +399,7 @@ private:
     }
 };
 
-// ------------------------ Convolution Utilities (simple) --------------------
-
+// Convolution Utilities (simple)
 // Very naive time-domain convolution (for short IRs). For long IRs use FFT convolution.
 std::vector<double> convolveTimeDomain(const std::vector<double>& signal, const std::vector<double>& ir) {
     size_t n = signal.size();
@@ -417,8 +414,7 @@ std::vector<double> convolveTimeDomain(const std::vector<double>& signal, const 
     return out;
 }
 
-// ----------------------------- Example usage -------------------------------
-
+// Example usage
 int main() {
     using namespace std::chrono;
     std::cout << "Audio Ray Tracer Demo — TX Engine Acoustic Module\n";
@@ -500,4 +496,3 @@ int main() {
     return 0;
 
 }
-
